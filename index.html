@@ -75,10 +75,17 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,600;1,6..96,500&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 
     <style>
     :root {
+    /* type roles, from the brand board */
+    --font-caps: 'Cinzel', 'Trajan Pro', Georgia, serif;
+    --font-display: 'Cormorant', 'Cormorant Garamond', Georgia, serif;
+    --font-ui: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+    --font-read: 'Newsreader', Georgia, serif;
+    --font-code: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+
         --study-deep: #121611;
         --study: #1a1f1a;
         --study-raised: #213624;
@@ -103,7 +110,7 @@
     html { font-size: 18px; scroll-behavior: smooth; }
 
     body {
-        font-family: 'Newsreader', Georgia, serif;
+        font-family: var(--font-ui); font-size: 0.9rem;
         background:
             radial-gradient(ellipse 80% 55% at 72% 8%, rgba(176, 138, 62, 0.08), transparent 60%),
             radial-gradient(ellipse 60% 40% at 15% 90%, rgba(122, 46, 42, 0.05), transparent 60%),
@@ -133,19 +140,19 @@
     /* --- HEADER --- */
     header { padding: 2.75rem 0 1.5rem; border-bottom: 1px solid var(--brass); }
     .masthead { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.5rem; }
-    .brand { font-family: 'Bodoni Moda', Didot, serif; font-size: 1.7rem; font-weight: 500; color: var(--heading); text-decoration: none; letter-spacing: 0.01em; }
-    .brand span { color: var(--brass); font-style: italic; }
-    .tagline { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; color: var(--brass); letter-spacing: 0.16em; text-transform: uppercase; }
+    .brand { font-family: var(--font-caps); text-transform: uppercase; font-size: 1.22rem; font-weight: 500; color: var(--heading); text-decoration: none; letter-spacing: 0.17em; }
+    .brand span { color: var(--brass); font-style: normal; }
+    .tagline { font-family: var(--font-caps); font-weight: 500; font-size: 0.68rem; color: var(--brass); letter-spacing: 0.16em; text-transform: uppercase; }
 
     nav { display: flex; gap: 1.85rem; padding: 1.1rem 0; border-bottom: 1px solid var(--rule); flex-wrap: wrap; }
-    nav a { font-family: 'JetBrains Mono', monospace; font-size: 0.71rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--ink-dim); text-decoration: none; transition: color 0.2s; }
+    nav a { font-family: var(--font-ui); font-weight: 500; font-size: 0.71rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--ink-dim); text-decoration: none; transition: color 0.2s; }
     nav a:hover { color: var(--brass-bright); }
 
     /* --- SECTION SHELL --- */
     section { padding: 3.25rem 0; }
-    .section-label { font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--brass); margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.85rem; }
+    .section-label { font-family: var(--font-caps); font-weight: 500; font-size: 0.65rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--brass); margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.85rem; }
     .section-label::before { content: ''; width: 28px; height: 1px; background: var(--brass); display: inline-block; }
-    section h2 { font-family: 'Bodoni Moda', Didot, serif; font-size: 1.85rem; font-weight: 500; line-height: 1.18; color: var(--heading); margin-bottom: 1.1rem; letter-spacing: -0.01em; }
+    section h2 { font-family: var(--font-display); font-size: 2.07rem; font-weight: 600; line-height: 1.18; color: var(--heading); margin-bottom: 1.1rem; letter-spacing: -0.01em; }
     section p { color: var(--ink-dim); margin-bottom: 1rem; max-width: 660px; }
     section p:last-child { margin-bottom: 0; }
 
@@ -159,17 +166,17 @@
         linear-gradient(95deg, rgba(12,15,11,0.95) 0%, rgba(12,15,11,0.82) 32%, rgba(12,15,11,0.48) 60%, rgba(12,15,11,0.30) 100%),
         linear-gradient(180deg, rgba(12,15,11,0.6) 0%, transparent 22%, transparent 52%, rgba(12,15,11,0.95) 100%); }
     .hero-inner { position: relative; z-index: 2; flex: 1; width: 100%; max-width: 880px; margin: 0 auto; padding: 6rem 2rem 4.5rem; display: flex; flex-direction: column; justify-content: center; }
-    .hero-eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--brass); margin-bottom: 1.6rem; display: flex; align-items: center; gap: 0.85rem; }
+    .hero-eyebrow { font-family: var(--font-caps); font-weight: 500; font-size: 0.72rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--brass); margin-bottom: 1.6rem; display: flex; align-items: center; gap: 0.85rem; }
     .hero-eyebrow::before { content: ''; width: 30px; height: 1px; background: var(--brass); }
-    .hero h1 { font-family: 'Bodoni Moda', Didot, serif; font-size: clamp(2.5rem, 5.6vw, 4.2rem); font-weight: 500; line-height: 1.02; letter-spacing: -0.015em; color: var(--heading); margin-bottom: 1.5rem; max-width: 15ch; text-wrap: balance; text-shadow: 0 2px 30px rgba(0,0,0,0.55); }
+    .hero h1 { font-family: var(--font-display); font-size: clamp(2.8rem, 6.27vw, 4.7rem); font-weight: 600; line-height: 1.02; letter-spacing: -0.015em; color: var(--heading); margin-bottom: 1.5rem; max-width: 17ch; text-wrap: balance; text-shadow: 0 2px 30px rgba(0,0,0,0.55); }
     .hero h1 em { font-style: italic; }
     .hero-divider { width: 220px; max-width: 62%; height: 1px; background: var(--brass); opacity: 0.75; margin: 0 0 1.5rem; position: relative; }
     .hero-divider::after { content: ''; position: absolute; left: 50%; top: -2px; width: 5px; height: 5px; background: var(--brass-bright); border-radius: 50%; transform: translateX(-50%); }
-    .hero-lede { font-size: 1.16rem; line-height: 1.65; color: var(--ink); max-width: 540px; text-shadow: 0 1px 18px rgba(0,0,0,0.55); }
-    .hero-status { font-family: 'JetBrains Mono', monospace; font-size: 0.66rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--brass-bright); margin-top: 2.25rem; display: flex; align-items: center; gap: 0.6rem; text-shadow: 0 1px 18px rgba(0,0,0,0.55); }
+    .hero-lede { font-size: 1.04rem; line-height: 1.65; color: var(--ink); max-width: 540px; text-shadow: 0 1px 18px rgba(0,0,0,0.55); }
+    .hero-status { font-family: var(--font-ui); font-weight: 500; font-size: 0.66rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--brass-bright); margin-top: 2.25rem; display: flex; align-items: center; gap: 0.6rem; text-shadow: 0 1px 18px rgba(0,0,0,0.55); }
     .hero-status::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--brass-bright); box-shadow: 0 0 10px rgba(220,186,114,0.7); flex-shrink: 0; }
     .hero-ctas { display: flex; gap: 0.9rem; flex-wrap: wrap; margin-top: 1rem; }
-    .cta { font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.16em; padding: 0.95rem 1.7rem; text-decoration: none; border: 1px solid var(--brass); transition: all 0.2s; display: inline-block; }
+    .cta { font-family: var(--font-ui); font-weight: 500; font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.16em; padding: 0.95rem 1.7rem; text-decoration: none; border: 1px solid var(--brass); transition: all 0.2s; display: inline-block; }
     .cta--primary { background: var(--brass); color: var(--study-deep); font-weight: 500; }
     .cta--primary:hover { background: var(--brass-bright); border-color: var(--brass-bright); box-shadow: 0 0 28px rgba(176,138,62,0.3); }
     .cta--secondary { background: rgba(12,15,11,0.35); color: var(--brass-bright); }
@@ -179,22 +186,22 @@
     .triad { display: flex; gap: 2.75rem; flex-wrap: wrap; margin-top: 3rem; }
     .triad-item { display: flex; align-items: center; gap: 0.85rem; }
     .triad-item > svg { width: 38px; height: 38px; color: var(--brass-bright); flex-shrink: 0; }
-    .triad-label { font-family: 'JetBrains Mono', monospace; font-size: 0.6rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--brass); display: block; margin-bottom: 0.25rem; }
-    .triad-title { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.3rem; line-height: 1; color: var(--heading); display: block; }
-    .hero-tagline { position: relative; z-index: 2; padding: 1rem 2rem; text-align: center; border-top: 1px solid var(--rule-faint); background: rgba(12,15,11,0.5); font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; letter-spacing: 0.26em; text-transform: uppercase; color: var(--brass); }
+    .triad-label { font-family: var(--font-caps); font-weight: 500; font-size: 0.64rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--brass); display: block; margin-bottom: 0.25rem; }
+    .triad-title { font-family: var(--font-display); font-style: italic; font-size: 1.3rem; line-height: 1; color: var(--heading); display: block; }
+    .hero-tagline { position: relative; z-index: 2; padding: 1rem 2rem; text-align: center; border-top: 1px solid var(--rule-faint); background: rgba(12,15,11,0.5); font-family: var(--font-caps); font-weight: 500; font-size: 0.64rem; letter-spacing: 0.26em; text-transform: uppercase; color: var(--brass); }
     .hero-tagline .sep { color: var(--ink-faint); margin: 0 0.55rem; }
 
     /* --- BULLETIN (HNGRY recap) --- */
     .bulletin { position: relative; margin: 3rem 0 0.5rem; padding: 1.9rem 2rem; background: rgba(0,0,0,0.18); border: 1px solid var(--rule); border-left: 2px solid var(--brass); }
     .bulletin-header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.5rem 1.5rem; margin-bottom: 1rem; }
-    .bulletin-label { font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.2em; color: var(--brass); display: flex; align-items: center; gap: 0.6rem; }
+    .bulletin-label { font-family: var(--font-caps); font-weight: 500; font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.2em; color: var(--brass); display: flex; align-items: center; gap: 0.6rem; }
     .bulletin-label::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--brass-bright); box-shadow: 0 0 10px rgba(220,186,114,0.7); }
-    .bulletin-time { font-family: 'JetBrains Mono', monospace; font-size: 0.66rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-faint); }
-    .bulletin h2 { font-family: 'Bodoni Moda', Didot, serif; font-size: 1.5rem; font-weight: 500; line-height: 1.18; margin-bottom: 0.85rem; color: var(--heading); }
+    .bulletin-time { font-family: var(--font-ui); font-weight: 500; font-size: 0.66rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-faint); }
+    .bulletin h2 { font-family: var(--font-display); font-size: 1.68rem; font-weight: 600; line-height: 1.18; margin-bottom: 0.85rem; color: var(--heading); }
     .bulletin h2 em { font-style: italic; color: var(--brass-bright); }
-    .bulletin p { font-size: 0.95rem; line-height: 1.7; color: var(--ink-dim); margin-bottom: 1.1rem; max-width: none; }
+    .bulletin p { font-size: 0.85rem; line-height: 1.7; color: var(--ink-dim); margin-bottom: 1.1rem; max-width: none; }
     .bulletin-actions { display: flex; gap: 1.5rem; flex-wrap: wrap; align-items: center; }
-    .bulletin-cta { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; text-decoration: none; display: inline-flex; align-items: center; gap: 0.4rem; transition: color 0.2s; }
+    .bulletin-cta { font-family: var(--font-ui); font-weight: 500; font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; text-decoration: none; display: inline-flex; align-items: center; gap: 0.4rem; transition: color 0.2s; }
     .bulletin-cta--primary { color: var(--brass-bright); }
     .bulletin-cta--primary:hover { color: var(--lamp); }
     .bulletin-cta--secondary { color: var(--ink-dim); }
@@ -204,8 +211,8 @@
     .principles { list-style: none; margin: 0; padding: 0; }
     .principle { display: grid; grid-template-columns: 3.5rem 1fr; gap: 1.75rem; padding: 1.4rem 0; align-items: baseline; border-bottom: 1px dashed var(--rule-faint); }
     .principle:last-child { border-bottom: none; }
-    .principle-num { font-family: 'Bodoni Moda', Didot, serif; font-style: italic; font-size: 1.9rem; line-height: 1; color: var(--brass-bright); }
-    .principle-text { font-family: 'Cormorant Garamond', serif; font-size: 1.45rem; line-height: 1.4; color: var(--ink); max-width: 620px; margin: 0; }
+    .principle-num { font-family: var(--font-display); font-weight: 600; font-style: italic; font-size: 2.13rem; line-height: 1; color: var(--brass-bright); }
+    .principle-text { font-family: var(--font-display); font-size: 1.45rem; line-height: 1.4; color: var(--ink); max-width: 620px; margin: 0; }
 
     /* --- ABOUT --- */
     .bio-grid { display: grid; grid-template-columns: 230px 1fr; gap: 3rem; align-items: start; margin-top: 1.5rem; }
@@ -215,29 +222,29 @@
     .brass-corner { position: absolute; width: 22px; height: 22px; border: 1px solid var(--brass); z-index: 2; }
     .brass-corner.tl { top: -7px; left: -7px; border-right: none; border-bottom: none; }
     .brass-corner.br { bottom: -7px; right: -7px; border-left: none; border-top: none; }
-    .bio-text p { margin-bottom: 1.1rem; color: var(--ink); font-size: 1.02rem; }
+    .bio-text p { margin-bottom: 1.1rem; color: var(--ink); font-size: 0.92rem; }
     .bio-text a, section > p a { color: var(--brass-bright); text-decoration: none; border-bottom: 1px solid rgba(205,164,92,0.4); }
     .bio-text a:hover, section > p a:hover { color: var(--lamp); }
     .bio-stats { display: flex; gap: 2.25rem; margin-top: 1.75rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); flex-wrap: wrap; }
     .stat { display: flex; flex-direction: column; max-width: 150px; }
-    .stat-number { font-family: 'Bodoni Moda', Didot, serif; font-size: 2.1rem; font-weight: 500; color: var(--brass-bright); line-height: 1; }
-    .stat-label { font-family: 'JetBrains Mono', monospace; font-size: 0.56rem; text-transform: uppercase; letter-spacing: 0.13em; color: var(--ink-faint); margin-top: 0.45rem; line-height: 1.5; }
+    .stat-number { font-family: var(--font-display); font-size: 2.35rem; font-weight: 600; color: var(--brass-bright); line-height: 1; }
+    .stat-label { font-family: var(--font-ui); font-weight: 500; font-size: 0.56rem; text-transform: uppercase; letter-spacing: 0.13em; color: var(--ink-faint); margin-top: 0.45rem; line-height: 1.5; }
 
     /* --- PUBLISHED WORK --- */
     .credentials { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--rule); border: 1px solid var(--rule); margin-top: 1.75rem; }
     .credentials > .credential:last-child:nth-child(odd) { grid-column: 1 / -1; }
     .credential { background: var(--study); padding: 1.6rem 1.5rem; }
-    .credential-source { font-family: 'JetBrains Mono', monospace; font-size: 0.58rem; text-transform: uppercase; letter-spacing: 0.16em; color: var(--brass); margin-bottom: 0.6rem; }
-    .credential h3 { font-family: 'Bodoni Moda', Didot, serif; font-size: 1.08rem; font-weight: 500; line-height: 1.3; color: var(--heading); margin-bottom: 0.5rem; }
-    .credential p { font-size: 0.85rem; line-height: 1.6; color: var(--ink-dim); margin-bottom: 0.85rem; max-width: none; }
-    .credential a { font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--brass); text-decoration: none; }
+    .credential-source { font-family: var(--font-ui); font-weight: 500; font-size: 0.58rem; text-transform: uppercase; letter-spacing: 0.16em; color: var(--brass); margin-bottom: 0.6rem; }
+    .credential h3 { font-family: var(--font-display); font-size: 1.21rem; font-weight: 600; line-height: 1.3; color: var(--heading); margin-bottom: 0.5rem; }
+    .credential p { font-size: 0.78rem; line-height: 1.6; color: var(--ink-dim); margin-bottom: 0.85rem; max-width: none; }
+    .credential a { font-family: var(--font-ui); font-weight: 500; font-size: 0.64rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--brass); text-decoration: none; }
     .credential a:hover { color: var(--brass-bright); }
     .credential a + a { margin-left: 1.25rem; }
     .repost-note a { color: var(--brass-bright); text-decoration: none; border-bottom: 1px solid rgba(205,164,92,0.4); }
 
     /* --- PULLQUOTE --- */
     .pullquote { padding: 3.5rem 0; text-align: center; }
-    .pullquote blockquote { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.5rem, 3vw, 2rem); font-style: italic; line-height: 1.4; color: var(--ink); max-width: 720px; margin: 0 auto; }
+    .pullquote blockquote { font-family: var(--font-display); font-size: clamp(1.5rem, 3vw, 2rem); font-style: italic; line-height: 1.4; color: var(--ink); max-width: 720px; margin: 0 auto; }
     .pullquote blockquote .hl { color: var(--brass-bright); }
     .pullquote-rule { width: 100px; height: 1px; background: var(--brass); margin: 0 auto 2rem; opacity: 0.6; }
 
@@ -245,33 +252,33 @@
     .post-list { margin-top: 1.75rem; border-top: 1px solid var(--rule); }
     .post-card { display: block; padding: 1.75rem 0; border-bottom: 1px solid var(--rule-faint); text-decoration: none; color: inherit; transition: background 0.2s, padding-left 0.2s; }
     .post-card:hover { background: rgba(176,138,62,0.03); padding-left: 0.5rem; }
-    .post-meta { font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--ink-faint); margin-bottom: 0.55rem; }
-    .post-card h3 { font-family: 'Bodoni Moda', Didot, serif; font-size: 1.3rem; font-weight: 500; line-height: 1.22; margin-bottom: 0.5rem; color: var(--heading); transition: color 0.2s; }
+    .post-meta { font-family: var(--font-ui); font-weight: 500; font-size: 0.62rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--ink-faint); margin-bottom: 0.55rem; }
+    .post-card h3 { font-family: var(--font-display); font-size: 1.46rem; font-weight: 600; line-height: 1.22; margin-bottom: 0.5rem; color: var(--heading); transition: color 0.2s; }
     .post-card:hover h3 { color: var(--brass-bright); }
-    .post-card p { font-size: 0.92rem; line-height: 1.65; color: var(--ink-dim); margin-bottom: 0.6rem; max-width: 680px; }
-    .post-link { font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--brass); }
+    .post-card p { font-size: 0.85rem; line-height: 1.65; color: var(--ink-dim); margin-bottom: 0.6rem; max-width: 680px; }
+    .post-link { font-family: var(--font-ui); font-weight: 500; font-size: 0.64rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--brass); }
     .more-link-wrap { text-align: right; margin-top: 1.25rem; }
-    .more-link { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--brass); text-decoration: none; border-bottom: 1px solid transparent; transition: border-color 0.2s; }
+    .more-link { font-family: var(--font-ui); font-weight: 500; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--brass); text-decoration: none; border-bottom: 1px solid transparent; transition: border-color 0.2s; }
     .more-link:hover { border-bottom-color: var(--brass); }
 
     /* --- WHAT I DO --- */
     .services { margin-top: 1.5rem; border-top: 1px solid var(--rule); }
     .service { padding: 1.6rem 0; border-bottom: 1px solid var(--rule-faint); display: grid; grid-template-columns: 190px 1fr; gap: 2rem; }
     .service:last-child { border-bottom: none; }
-    .service-name { font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--brass-bright); padding-top: 0.15rem; }
-    .service p { font-size: 0.92rem; color: var(--ink-dim); margin: 0; }
+    .service-name { font-family: var(--font-caps); font-weight: 500; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--brass-bright); padding-top: 0.15rem; }
+    .service p { font-size: 0.85rem; color: var(--ink-dim); margin: 0; }
 
     /* --- CONTACT --- */
     .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--rule); border: 1px solid var(--rule); margin-top: 1.75rem; }
     .contact-method { background: var(--study); padding: 1.4rem 1.5rem; }
-    .contact-type { font-family: 'JetBrains Mono', monospace; font-size: 0.58rem; text-transform: uppercase; letter-spacing: 0.16em; color: var(--ink-faint); margin-bottom: 0.45rem; }
-    .contact-method a { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.25rem; color: var(--brass-bright); text-decoration: none; transition: color 0.2s; }
+    .contact-type { font-family: var(--font-ui); font-weight: 500; font-size: 0.58rem; text-transform: uppercase; letter-spacing: 0.16em; color: var(--ink-faint); margin-bottom: 0.45rem; }
+    .contact-method a { font-family: var(--font-display); font-style: italic; font-size: 1.25rem; color: var(--brass-bright); text-decoration: none; transition: color 0.2s; }
     .contact-method a:hover { color: var(--lamp); }
-    .contact-method span { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.25rem; color: var(--ink); }
+    .contact-method span { font-family: var(--font-display); font-style: italic; font-size: 1.25rem; color: var(--ink); }
 
     /* --- FOOTER --- */
     footer { padding: 2rem 0 3rem; border-top: 1px solid var(--brass); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-top: 1rem; }
-    footer p { font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--ink-faint); }
+    footer p { font-family: var(--font-ui); font-weight: 500; font-size: 0.62rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--ink-faint); }
 
     /* --- REVEAL --- */
     .reveal { opacity: 0; transform: translateY(16px); transition: opacity 0.6s ease, transform 0.6s ease; }
@@ -280,6 +287,7 @@
 
     /* --- RESPONSIVE --- */
     @media (max-width: 760px) {
+        .tagline { font-size: 0.6rem; letter-spacing: 0.12em; }
         html { font-size: 16px; }
         .triad { grid-template-columns: 1fr; gap: 1.25rem; }
         .bio-grid { grid-template-columns: 1fr; gap: 1.5rem; }
@@ -298,12 +306,12 @@
 
     /* --- LAUNCH CALLOUT (Built in a Sentence, episode one) --- */
     .callout { margin: 1.5rem 0 0.25rem; padding: 1.4rem 1.6rem 1.5rem; border: 1px solid var(--brass); background: var(--study-raised); display: grid; gap: 0.7rem; }
-    .callout-label { font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--lamp); }
-    .callout-title { font-family: 'Bodoni Moda', Didot, serif; font-size: 1.6rem; font-weight: 500; line-height: 1.2; color: var(--heading); letter-spacing: -0.01em; }
+    .callout-label { font-family: var(--font-caps); font-weight: 500; font-size: 0.65rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--lamp); }
+    .callout-title { font-family: var(--font-display); font-size: 1.79rem; font-weight: 600; line-height: 1.2; color: var(--heading); letter-spacing: -0.01em; }
     .callout-title em { color: var(--brass-bright); font-style: italic; }
     .callout-text { color: var(--ink-dim); max-width: 46rem; }
     .callout-links { display: flex; flex-wrap: wrap; gap: 0.75rem 1.75rem; margin-top: 0.25rem; }
-    .callout-links a { font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--brass-bright); text-decoration: none; border-bottom: 1px solid var(--brass); padding-bottom: 0.15rem; }
+    .callout-links a { font-family: var(--font-ui); font-weight: 500; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--brass-bright); text-decoration: none; border-bottom: 1px solid var(--brass); padding-bottom: 0.15rem; }
     .callout-links a:hover { color: var(--lamp); border-color: var(--lamp); }
     </style>
 </head>

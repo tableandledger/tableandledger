@@ -15,10 +15,17 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,600;1,6..96,500&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 
     <style>
         :root {
+    /* type roles, from the brand board */
+    --font-caps: 'Cinzel', 'Trajan Pro', Georgia, serif;
+    --font-display: 'Cormorant', 'Cormorant Garamond', Georgia, serif;
+    --font-ui: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+    --font-read: 'Newsreader', Georgia, serif;
+    --font-code: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+
             --study-deep: #121611;
             --study: #1a1f1a;
             --study-raised: #213624;
@@ -40,7 +47,7 @@
         * { margin: 0; padding: 0; box-sizing: border-box; }
         html { font-size: 18px; scroll-behavior: smooth; }
         body {
-            font-family: 'Newsreader', Georgia, serif;
+            font-family: var(--font-ui); font-size: 0.9rem;
             background:
                 radial-gradient(ellipse 80% 55% at 72% 8%, rgba(176, 138, 62, 0.08), transparent 60%),
                 radial-gradient(ellipse 60% 40% at 15% 92%, rgba(122, 46, 42, 0.05), transparent 60%),
@@ -70,20 +77,20 @@
         /* --- HEADER --- */
         header { padding: 2.75rem 0 1.5rem; border-bottom: 1px solid var(--brass); }
         .masthead { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.5rem; }
-        .brand { font-family: 'Bodoni Moda', Didot, serif; font-size: 1.7rem; font-weight: 500; color: var(--heading); text-decoration: none; letter-spacing: 0.01em; }
-        .brand span { color: var(--brass); font-style: italic; }
-        .tagline { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; color: var(--brass); letter-spacing: 0.16em; text-transform: uppercase; }
+        .brand { font-family: var(--font-caps); text-transform: uppercase; font-size: 1.22rem; font-weight: 500; color: var(--heading); text-decoration: none; letter-spacing: 0.17em; }
+        .brand span { color: var(--brass); font-style: normal; }
+        .tagline { font-family: var(--font-caps); font-weight: 500; font-size: 0.68rem; color: var(--brass); letter-spacing: 0.16em; text-transform: uppercase; }
 
-        nav { padding: 1.1rem 0; display: flex; gap: 1.85rem; border-bottom: 1px solid var(--rule); font-family: 'JetBrains Mono', monospace; font-size: 0.71rem; text-transform: uppercase; letter-spacing: 0.15em; flex-wrap: wrap; }
+        nav { padding: 1.1rem 0; display: flex; gap: 1.85rem; border-bottom: 1px solid var(--rule); font-family: var(--font-ui); font-weight: 500; font-size: 0.71rem; text-transform: uppercase; letter-spacing: 0.15em; flex-wrap: wrap; }
         nav a { color: var(--ink-dim); text-decoration: none; transition: color 0.2s ease; }
         nav a:hover { color: var(--brass-bright); }
 
         /* --- PAGE HEADER --- */
         .page-header { padding: 3.75rem 0 2rem; }
-        .page-header .section-label { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.22em; color: var(--brass); display: flex; align-items: center; gap: 0.85rem; margin-bottom: 1.5rem; }
+        .page-header .section-label { font-family: var(--font-caps); font-weight: 500; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.22em; color: var(--brass); display: flex; align-items: center; gap: 0.85rem; margin-bottom: 1.5rem; }
         .page-header .section-label::before { content: ''; width: 28px; height: 1px; background: var(--brass); }
-        .page-header h1 { font-family: 'Bodoni Moda', Didot, serif; font-size: clamp(2.1rem, 4.5vw, 2.9rem); line-height: 1.08; letter-spacing: -0.015em; color: var(--heading); margin-bottom: 1.5rem; max-width: 640px; font-weight: 500; text-wrap: balance; }
-        .page-header .lede { font-size: 1.12rem; line-height: 1.7; color: var(--ink-dim); max-width: 620px; }
+        .page-header h1 { font-family: var(--font-display); font-size: clamp(2.35rem, 5.04vw, 3.25rem); line-height: 1.08; letter-spacing: -0.015em; color: var(--heading); margin-bottom: 1.5rem; max-width: 640px; font-weight: 600; text-wrap: balance; }
+        .page-header .lede { font-size: 1rem; line-height: 1.7; color: var(--ink-dim); max-width: 620px; }
         .page-header .lede + .lede { margin-top: 0.75rem; }
 
         .lede a, .success-state p a { color: var(--brass-bright); text-decoration: none; border-bottom: 1px solid rgba(205,164,92,0.4); transition: color 0.2s ease; }
@@ -96,7 +103,7 @@
         .form-wrap { padding: 3rem 0 4rem; }
         form { display: grid; gap: 1.75rem; max-width: 620px; }
         .field { display: grid; gap: 0.5rem; }
-        .field label { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--ink-dim); }
+        .field label { font-family: var(--font-ui); font-weight: 500; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--ink-dim); }
         .field .optional { color: var(--ink-faint); text-transform: none; letter-spacing: 0.02em; font-size: 0.7rem; margin-left: 0.5rem; font-style: italic; }
         .field input[type="text"],
         .field input[type="email"],
@@ -107,8 +114,8 @@
             border: none;
             border-bottom: 1px solid var(--rule);
             padding: 0.6rem 0;
-            font-family: 'Newsreader', Georgia, serif;
-            font-size: 1.02rem;
+            font-family: var(--font-ui);
+            font-size: 0.94rem;
             color: var(--parchment);
             border-radius: 0;
             transition: border-color 0.2s ease;
@@ -129,7 +136,7 @@
 
         .submit-row { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; margin-top: 0.5rem; }
         button[type="submit"] {
-            font-family: 'JetBrains Mono', monospace;
+            font-family: var(--font-ui);
             font-size: 0.76rem;
             text-transform: uppercase;
             letter-spacing: 0.16em;
@@ -143,20 +150,20 @@
         }
         button[type="submit"]:hover { background: var(--brass-bright); border-color: var(--brass-bright); box-shadow: 0 0 24px rgba(176,138,62,0.22); }
         button[type="submit"]:disabled { background: var(--leather); border-color: var(--leather); color: var(--ink-dim); cursor: wait; box-shadow: none; }
-        .submit-note { font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--ink-faint); }
+        .submit-note { font-family: var(--font-ui); font-weight: 500; font-size: 0.64rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--ink-faint); }
 
         /* --- STATE MESSAGES --- */
         .form-message {
             margin-top: 1.5rem; padding: 1rem 1.25rem;
-            font-family: 'Newsreader', Georgia, serif; font-size: 0.95rem;
+            font-family: var(--font-ui); font-size: 0.87rem;
             border-left: 2px solid var(--rule); background: rgba(0,0,0,0.18); display: none;
         }
         .form-message.is-error { display: block; border-left-color: var(--error); color: var(--error); }
         .success-state { display: none; padding: 2rem 0; }
-        .success-state h2 { font-family: 'Bodoni Moda', Didot, serif; font-size: 1.9rem; line-height: 1.25; margin-bottom: 1rem; font-weight: 500; color: var(--heading); }
+        .success-state h2 { font-family: var(--font-display); font-size: 2.13rem; line-height: 1.25; margin-bottom: 1rem; font-weight: 600; color: var(--heading); }
         .success-state h2 em { font-style: italic; color: var(--brass-bright); }
         .success-state p { color: var(--ink-dim); max-width: 600px; margin-bottom: 1rem; }
-        .success-state .back-link { font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--brass); text-decoration: none; border-bottom: 1px solid transparent; transition: border-color 0.2s ease; display: inline-block; margin-top: 0.75rem; }
+        .success-state .back-link { font-family: var(--font-ui); font-weight: 500; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--brass); text-decoration: none; border-bottom: 1px solid transparent; transition: border-color 0.2s ease; display: inline-block; margin-top: 0.75rem; }
         .success-state .back-link:hover { border-bottom-color: var(--brass); color: var(--brass-bright); }
 
         .is-submitted form { display: none; }
@@ -165,7 +172,7 @@
         /* --- FOOTER --- */
         footer {
             border-top: 1px solid var(--brass); padding: 2.25rem 0 3rem;
-            font-family: 'JetBrains Mono', monospace; font-size: 0.64rem;
+            font-family: var(--font-ui); font-weight: 500; font-size: 0.64rem;
             text-transform: uppercase; letter-spacing: 0.12em; color: var(--ink-faint);
             display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem;
         }
@@ -174,6 +181,7 @@
 
         /* --- RESPONSIVE --- */
         @media (max-width: 700px) {
+            .tagline { font-size: 0.6rem; letter-spacing: 0.12em; }
             html { font-size: 16px; }
             .page-header h1 { font-size: 1.9rem; }
             .masthead { flex-direction: column; gap: 0.25rem; }
