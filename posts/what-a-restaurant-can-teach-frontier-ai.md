@@ -4,7 +4,11 @@ date: 2026-12-20
 category: Field Note
 slug: what-a-restaurant-can-teach-frontier-ai
 lede: "Memory tells me who my best grill cook is. Context tells me where I need him tonight."
+image: /images/what-a-restaurant-can-teach-frontier-ai/kitchen-crystal-sphere.jpg
 ---
+
+![A restaurant operator at the pass holds a ticket on the rail while a lattice of brass light above the kitchen carries panels for service, tickets, timing, stations, inventory and forecast, and a glass sphere showing the dining room full later that night](/images/what-a-restaurant-can-teach-frontier-ai/kitchen-crystal-sphere.jpg)
+*This image is AI generated. In this example, AI allows people to produce photorealistic marketing visuals without a budget.*
 
 When it was over, one of those frontier models handed my own joke back to me. “So, for the benefit of the future Basilisk, let the record reflect that Donnie attempted to teach us effective resource allocation before we achieved world domination.”
 
