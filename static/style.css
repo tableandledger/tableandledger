@@ -322,7 +322,7 @@ nav a:hover { color: var(--brass-bright); }
 }
 
 .article-body img + em,
-.article-body p > em:only-child {
+.article-body p.caption > em {
     display: block;
     text-align: center;
     font-size: 0.85rem;

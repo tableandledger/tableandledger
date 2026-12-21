@@ -105,7 +105,13 @@ function buildPosts() {
         }
 
         // Convert markdown to HTML
-        const htmlContent = marked.parse(content);
+        // A paragraph that is nothing but one italic run is a caption.
+        // Mark it here: CSS :only-child ignores text, so it cannot tell
+        // a caption from an italic title inside a sentence.
+        const htmlContent = marked.parse(content).replace(
+            /<p>(<em>(?:(?!<\/?em>|<\/p>)[\s\S])*<\/em>)<\/p>/g,
+            '<p class="caption">$1</p>'
+        );
 
         // Normalize date to string (gray-matter may return Date object)
         const dateStr = data.date instanceof Date
