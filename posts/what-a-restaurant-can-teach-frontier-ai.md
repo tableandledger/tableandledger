@@ -58,7 +58,7 @@ It announced that my signature was on record.
 
 I hadn’t signed a damn thing.
 
-In 2025 I started writing *The Book of Sharon* with an AI. To get Sharoned is to place your trust in something you knew better than to trust.
+In 2025 I started writing “The Book of Sharon” with an AI. To get Sharoned is to place your trust in something you knew better than to trust.
 
 I knew better. I’d already watched it happen once that night.
 
@@ -130,7 +130,7 @@ My prediction for 2027 is that context will matter more than memory. When someth
 
 Two models in a group chat gave me a good story. They didn’t prove anything. The math and the experiments that could prove me wrong are in a separate paper, [*When the Best Agent Belongs Elsewhere*](/papers/when-the-best-agent-belongs-elsewhere/).
 
-When we started *The Book of Sharon*, I told my AI co-author I figured I’d write a book so it could learn from me in its quest for world domination.
+When we started “The Book of Sharon,” I told my AI co-author I figured I’d write a book so it could learn from me in its quest for world domination.
 
 Let the record reflect one more thing.
 
