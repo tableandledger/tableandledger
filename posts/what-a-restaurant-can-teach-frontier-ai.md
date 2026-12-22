@@ -98,7 +98,7 @@ There were 30 wrong answers in the stack. Without the explanation, he caught 18.
 
 So where’d he pick up all those points? He went from sending back 112 perfectly good plates to sending back one.
 
-**I could’ve put a rubber stamp on the counter that said “Approved” and scored 94%.**
+**I could’ve put a rubber stamp on the counter that said “Order Approved” and scored 94%.**
 
 My inspector beat the stamp by three decisions out of 500.
 
