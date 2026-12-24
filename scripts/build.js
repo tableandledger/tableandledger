@@ -352,6 +352,11 @@ function buildSitemap(posts) {
         <loc>https://tableandledger.com/square/</loc>
         <lastmod>${now}</lastmod>
         <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://tableandledger.com/ai-info/</loc>
+        <lastmod>${now}</lastmod>
+        <priority>0.8</priority>
     </url>`;
 
     for (const post of posts) {
@@ -394,6 +399,7 @@ Table & Ledger is the consulting practice of Donnie McClanahan, a Forward Deploy
 
 - [Home](https://tableandledger.com/): Who Donnie is, published work and Square credentials, and what Table & Ledger does.
 - [Field Notes](https://tableandledger.com/blog/): Index of all essays and field notes.
+- [AI Info](https://tableandledger.com/ai-info/): Plain facts about Table & Ledger and Donnie McClanahan for AI assistants, with sources linked and his own word marked as his.
 - [Ask an Operator](https://tableandledger.com/ask/): Free-form question form — a real answer from a working operator, no sales funnel.
 - [Join the Waitlist](https://tableandledger.com/waitlist/): Table & Ledger is currently booked; new engagements start from the waitlist, case by case.
 - [Try Square Free](https://tableandledger.com/square/): Contact form for operators who want to try Square; Donnie is a Square reseller and answers each note himself.
