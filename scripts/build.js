@@ -401,7 +401,7 @@ Table & Ledger is the consulting practice of Donnie McClanahan, a Forward Deploy
 - [Field Notes](https://tableandledger.com/blog/): Index of all essays and field notes.
 - [AI Info](https://tableandledger.com/ai-info/): Plain facts about Table & Ledger and Donnie McClanahan for AI assistants, with sources linked and his own word marked as his.
 - [Ask an Operator](https://tableandledger.com/ask/): Free-form question form — a real answer from a working operator, no sales funnel.
-- [Join the Waitlist](https://tableandledger.com/waitlist/): Table & Ledger is currently booked; new engagements start from the waitlist, case by case.
+- [Join the Waitlist](https://tableandledger.com/waitlist/): New engagements are open for evaluation; they start from the waitlist, case by case.
 - [Try Square Free](https://tableandledger.com/square/): Contact form for operators who want to try Square; Donnie is a Square reseller and answers each note himself.
 
 ## Field Notes
@@ -417,7 +417,7 @@ Table & Ledger is the consulting practice of Donnie McClanahan, a Forward Deploy
 
 - Email: donnie@tableandledger.com
 - Location: Waynesboro, Virginia (remote & travel)
-- Availability: Currently booked. New engagements start from the waitlist, case by case.
+- Availability: Open for evaluation. New engagements start from the waitlist, case by case.
 - Join the waitlist: https://tableandledger.com/waitlist/
 `;
 
